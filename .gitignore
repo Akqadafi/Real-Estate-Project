@@ -1,0 +1,62 @@
+# 🐍 Python bytecode
+__pycache__/
+*.py[cod]
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+
+# 🧪 Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# 📦 Environment
+.env
+.env.*
+.venv/
+venv/
+ENV/
+env.bak/
+env/
+
+# ⚙️ IDEs & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# 📊 Data
+*.csv
+*.xlsx
+*.xls
+*.tsv
+
+# 🔐 Keys & Auth
+kaggle.json
+*.pem
+*.key
+
+# 📦 Pip/Conda artifacts
+pip-log.txt
+conda-meta/
+*.conda
+*.pkl
+
+# 🧾 Logs
+*.log
+*.out
+
+# 🧼 Outputs
+*.png
+*.svg
+*.pdf
+*.jpg
+*.jpeg
+*.gif
+outputs/
+__output__/
+
+# 🐳 Docker/other
+*.dockerfile
+*.container
+*.lock
